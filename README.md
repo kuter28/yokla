@@ -4,6 +4,10 @@ React Native ve Expo Router ile JavaScript kullanılarak hazırlanmış bir mek�
 
 Hazırlayan: Erkut Saner Kara - 230202034
 
+## Canlı Test için:
+
+https://yokla.devosuit.com/
+
 ## Çalıştırma
 
 Node.js 22.13+ veya 24.3+ kullanabilirsiniz. Proje Node.js 24.13 ile hazırlanmıştır.
